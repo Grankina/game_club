@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:8080
+description: ""
+url: http://localhost:8080
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"userId\": 10,\r
+
+    \    \"roomId\": 5,\r
+
+    \    \"startDate\": \"2026-12-05T18:00:00\",\r
+
+    \    \"endDate\": \"2026-12-05T21:00:00\"\r
+
+    }"
+order: 1000

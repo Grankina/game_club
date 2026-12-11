@@ -1,0 +1,6 @@
+$kind: http-request
+name: reservations/get by id
+description: ""
+url: http://localhost:8080/8
+method: GET
+order: 3000
